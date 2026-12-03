@@ -3,6 +3,7 @@
 import { motion, useInView } from "framer-motion"
 import { useRef, useEffect, useState } from "react"
 import { useTranslation } from "react-i18next"
+import { Tilt3DCard } from "@/components/ui/tilt-3d-card"
 import { 
   Trophy, 
   Target, 
@@ -137,36 +138,34 @@ export default function StatisticsSection() {
         {/* Achievements Grid */}
         <div className="grid grid-cols-1 md:grid-cols-2 gap-8 mb-16">
           {achievements.map((achievement, index) => (
-            <motion.div
+            <Tilt3DCard
               key={index}
-              initial={{ opacity: 0, y: 20 }}
-              whileInView={{ opacity: 1, y: 0 }}
-              viewport={{ once: true }}
-              transition={{ delay: index * 0.1 }}
-              whileHover={{ y: -5 }}
-              className=" backdrop-blur-sm border border-gray-800 rounded-2xl p-8 hover:bg-gray-800/50 transition-all duration-300 group"
+              maxTilt={14}
+              className="backdrop-blur-md bg-white/60 dark:bg-gray-900/50 border border-gray-200 dark:border-gray-800 rounded-2xl p-8 hover:shadow-2xl hover:shadow-purple-500/15 transition-all duration-300 group"
             >
-              <div className="flex items-start justify-between mb-6">
-                <div className={`w-12 h-12 rounded-lg bg-gradient-to-br ${achievement.color} flex items-center justify-center `}>
-                  {achievement.icon}
+              <div style={{ transform: "translateZ(35px)" }}>
+                <div className="flex items-start justify-between mb-6">
+                  <div className={`w-12 h-12 rounded-lg bg-gradient-to-br ${achievement.color} flex items-center justify-center text-white shadow-lg`}>
+                    {achievement.icon}
+                  </div>
+                  <motion.div
+                    className={`text-3xl font-bold bg-gradient-to-r ${achievement.color} bg-clip-text text-transparent`}
+                    initial={{ scale: 0 }}
+                    whileInView={{ scale: 1 }}
+                    transition={{ delay: index * 0.1 + 0.3, type: "spring" }}
+                  >
+                    {achievement.metric}
+                  </motion.div>
                 </div>
-                <motion.div
-                  className={`text-3xl font-bold bg-gradient-to-r ${achievement.color} bg-clip-text text-transparent`}
-                  initial={{ scale: 0 }}
-                  whileInView={{ scale: 1 }}
-                  transition={{ delay: index * 0.1 + 0.3, type: "spring" }}
-                >
-                  {achievement.metric}
-                </motion.div>
+                
+                <h3 className="text-xl font-bold mb-2 group-hover:translate-x-1 transition-transform duration-300">
+                  {achievement.title}
+                </h3>
+                <p className="text-gray-600 dark:text-gray-400 leading-relaxed">
+                  {achievement.description}
+                </p>
               </div>
-              
-              <h3 className="text-xl font-bold  mb-2 group-hover:translate-x-1 transition-transform duration-300">
-                {achievement.title}
-              </h3>
-              <p className="text-gray-400 leading-relaxed">
-                {achievement.description}
-              </p>
-            </motion.div>
+            </Tilt3DCard>
           ))}
         </div>
 
@@ -261,20 +260,16 @@ const StatCard = ({ stat, index, isInView }: { stat: StatItem, index: number, is
   }, [isInView, stat.number, index])
 
   return (
-    <motion.div
-      initial={{ opacity: 0, y: 20 }}
-      whileInView={{ opacity: 1, y: 0 }}
-      viewport={{ once: true }}
-      transition={{ delay: index * 0.1 }}
-      whileHover={{ y: -10, scale: 1.05 }}
-      className="group relative  backdrop-blur-sm border border-gray-800 rounded-2xl p-8 hover:bg-gray-800/50 transition-all duration-300"
+    <Tilt3DCard
+      maxTilt={16}
+      className="group relative backdrop-blur-md bg-white/60 dark:bg-gray-900/50 border border-gray-200 dark:border-gray-800 rounded-2xl p-8 hover:shadow-2xl hover:shadow-blue-500/15 transition-all duration-300"
     >
       <div className="absolute inset-0 rounded-2xl opacity-0 group-hover:opacity-20 transition-opacity duration-500">
         <div className={`absolute inset-0 bg-gradient-to-br ${stat.color} rounded-2xl`}></div>
       </div>
 
-      <div className="relative z-10">
-        <div className={`w-16 h-16 rounded-xl bg-gradient-to-br ${stat.color} flex items-center justify-center mb-6 `}>
+      <div className="relative z-10" style={{ transform: "translateZ(40px)" }}>
+        <div className={`w-16 h-16 rounded-xl bg-gradient-to-br ${stat.color} flex items-center justify-center mb-6 text-white shadow-lg`}>
           {stat.icon}
         </div>
 
@@ -282,16 +277,16 @@ const StatCard = ({ stat, index, isInView }: { stat: StatItem, index: number, is
           {Math.floor(count)}{stat.suffix}
         </div>
 
-        <h3 className="text-xl font-bold  mb-3 group-hover:translate-x-1 transition-transform duration-300">
+        <h3 className="text-xl font-bold mb-3 group-hover:translate-x-1 transition-transform duration-300">
           {stat.label}
         </h3>
 
-        <p className="text-gray-400 leading-relaxed text-sm">
+        <p className="text-gray-600 dark:text-gray-400 leading-relaxed text-sm">
           {stat.description}
         </p>
 
         <div className={`absolute bottom-0 left-0 h-1 transition-all duration-500 bg-gradient-to-r ${stat.color} group-hover:w-full w-0`}></div>
       </div>
-    </motion.div>
+    </Tilt3DCard>
   )
 }

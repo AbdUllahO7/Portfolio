@@ -3,6 +3,7 @@
 import { motion } from "framer-motion"
 import { useState, useMemo } from "react"
 import { useTranslation } from "react-i18next"
+import { Tilt3DCard } from "@/components/ui/tilt-3d-card"
 import { getTechStack, getStats } from "@/constants/techStackData"
 
 export default function TechStackSection() {
@@ -76,25 +77,26 @@ export default function TechStackSection() {
               key={tech.name}
               initial={{ opacity: 0, y: 20 }}
               animate={{ opacity: 1, y: 0 }}
-              transition={{ delay: index * 0.1 }}
-              whileHover={{ y: -5, scale: 1.05 }}
-              className=" backdrop-blur-sm border border-gray-800 rounded-xl p-6 hover:bg-gray-800/50 transition-all duration-300 group"
+              transition={{ delay: index * 0.08 }}
+              className="h-full"
             >
-              <div className="text-center">
-                <div className="text-4xl mb-3">{tech.icon}</div>
-                <h3 className="text-lg font-bold mb-3 text-black dark:text-white">{tech.name}</h3>
-                
-                {/* Progress Bar */}
-                <div className="w-full bg-gray-700 rounded-full h-2 mb-2">
-                  <motion.div
-                    className={`h-2 rounded-full bg-gradient-to-r ${techStack[activeCategory as keyof typeof techStack].color}`}
-                    initial={{ width: 0 }}
-                    animate={{ width: `${tech.level}%` }}
-                    transition={{ duration: 1, delay: index * 0.1 }}
-                  />
+              <Tilt3DCard maxTilt={20} className="backdrop-blur-md bg-white/60 dark:bg-gray-900/50 border border-gray-200 dark:border-gray-800 rounded-xl p-6 hover:shadow-xl hover:shadow-purple-500/10 transition-all duration-300 group">
+                <div className="text-center" style={{ transform: "translateZ(42px)" }}>
+                  <div className="text-4xl mb-3 transition-transform duration-300 group-hover:scale-110">{tech.icon}</div>
+                  <h3 className="text-lg font-bold mb-3 text-black dark:text-white">{tech.name}</h3>
+                  
+                  {/* Progress Bar */}
+                  <div className="w-full bg-gray-200 dark:bg-gray-700 rounded-full h-2 mb-2">
+                    <motion.div
+                      className={`h-2 rounded-full bg-gradient-to-r ${techStack[activeCategory as keyof typeof techStack].color}`}
+                      initial={{ width: 0 }}
+                      animate={{ width: `${tech.level}%` }}
+                      transition={{ duration: 1, delay: index * 0.1 }}
+                    />
+                  </div>
+                  <span className="text-sm text-black dark:text-white">{tech.level}%</span>
                 </div>
-                <span className="text-sm text-black dark:text-white">{tech.level}%</span>
-              </div>
+              </Tilt3DCard>
             </motion.div>
           ))}
         </motion.div>

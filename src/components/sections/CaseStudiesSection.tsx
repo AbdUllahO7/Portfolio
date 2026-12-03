@@ -4,6 +4,7 @@ import { motion } from "framer-motion"
 import { useState, useMemo } from "react"
 import { useTranslation } from "react-i18next"
 import { getCaseStudies } from "@/constants/caseStudiesData"
+import { Tilt3DCard } from "@/components/ui/tilt-3d-card"
 import { 
   ExternalLink, 
   Code, 
@@ -81,21 +82,21 @@ export default function CaseStudiesSection() {
         >
           {/* Project Image */}
           <div className="relative">
-            <div className="relative overflow-hidden rounded-2xl">
+            <Tilt3DCard maxTilt={10} className="relative overflow-hidden rounded-2xl shadow-2xl shadow-blue-950/20">
               <Image
                 src={caseStudies[selectedCase].image}
                 alt={caseStudies[selectedCase].title}
                 width={600}
                 height={400}
-                className="w-full h-96 object-cover transition-transform duration-300 hover:scale-105"
+                className="w-full h-96 object-cover transition-transform duration-500 hover:scale-105"
               />
-              <div className="absolute inset-0 bg-gradient-to-t from-black/50 to-transparent"></div>
-              <div className="absolute bottom-4 left-4">
-                <span className={`px-3 py-1 rounded-full text-sm font-semibold bg-gradient-to-r ${caseStudies[selectedCase].color} `}>
+              <div className="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent"></div>
+              <div className="absolute bottom-4 left-4" style={{ transform: "translateZ(30px)" }}>
+                <span className={`px-3 py-1 rounded-full text-sm font-semibold text-white bg-gradient-to-r ${caseStudies[selectedCase].color} shadow-lg`}>
                   {caseStudies[selectedCase].category}
                 </span>
               </div>
-            </div>
+            </Tilt3DCard>
 
             {/* Project Stats */}
             <div className="grid grid-cols-3 gap-4 mt-6">
