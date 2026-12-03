@@ -271,3 +271,35 @@ body {
     animation: none !important;
   }
 }
+/* ------------------------------------------------------------------
+ * Hero "scroll into" (see components/ui/hero-scroll-into.tsx)
+ * Layout is decided in CSS, not JS, so the server-rendered HTML already
+ * has the final geometry → no layout shift on hydration.
+ * ------------------------------------------------------------------ */
+.hero-scroll-track {
+  position: relative;
+}
+
+.hero-scroll-stage {
+  position: relative;
+  min-height: 100vh;
+  min-height: 100svh;
+  /* The camera scales past the edges; clip it without a horizontal scrollbar. */
+  overflow: hidden;
+}
+
+/* Pin only where the hero fits on one screen (its content needs ~725px of
+   height below the fixed header) and motion is allowed. */
+@media (min-width: 1024px) and (min-height: 740px) and (prefers-reduced-motion: no-preference) {
+  .hero-scroll-track {
+    height: calc(100vh + var(--hero-pin-distance, 60vh));
+    height: calc(100svh + var(--hero-pin-distance, 60vh));
+  }
+
+  .hero-scroll-stage {
+    position: sticky;
+    top: 0;
+    height: 100vh;
+    height: 100svh;
+  }
+}
