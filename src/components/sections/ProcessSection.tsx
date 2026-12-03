@@ -3,6 +3,7 @@
 import { motion } from "framer-motion"
 import { useMemo } from "react"
 import { useTranslation } from "react-i18next"
+import { Tilt3DCard } from "@/components/ui/tilt-3d-card"
 import { getProcessSteps } from "@/constants/processData"
 import { ArrowRight } from "lucide-react"
 
@@ -91,26 +92,28 @@ export default function ProcessSection() {
                   </div>
 
                   {/* Card */}
-                  <div className="flex-1 backdrop-blur-sm border border-gray-800 rounded-xl p-6 mt-32 transition-all duration-300 group flex flex-col">
-                    <div className={`w-16 h-16 rounded-lg bg-gradient-to-br ${step.color} flex items-center justify-center mb-4 text-white mx-auto`}>
-                      {step.icon}
-                    </div>
-                    
-                    <h3 className="text-lg font-bold  mb-2 text-center">{step.title}</h3>
-                    <p className=" text-sm mb-4 text-center">{step.description}</p>
-                    
-                    <div className={`text-xs font-semibold text-center bg-gradient-to-r ${step.color} bg-clip-text text-transparent mb-4`}>
-                      {step.duration}
-                    </div>
+                  <div className="mt-32 flex-1 flex flex-col">
+                    <Tilt3DCard maxTilt={11} className="flex-1 backdrop-blur-md bg-white/60 dark:bg-gray-900/50 border border-gray-200 dark:border-gray-800 rounded-xl p-6 transition-all duration-300 group flex flex-col hover:shadow-xl hover:shadow-blue-500/10">
+                      <div className={`w-16 h-16 rounded-lg bg-gradient-to-br ${step.color} flex items-center justify-center mb-4 text-white mx-auto shadow-lg`} style={{ transform: "translateZ(24px)" }}>
+                        {step.icon}
+                      </div>
+                      
+                      <h3 className="text-lg font-bold mb-2 text-center">{step.title}</h3>
+                      <p className="text-sm mb-4 text-center">{step.description}</p>
+                      
+                      <div className={`text-xs font-semibold text-center bg-gradient-to-r ${step.color} bg-clip-text text-transparent mb-4`}>
+                        {step.duration}
+                      </div>
 
-                    <ul className="space-y-1 mt-auto">
-                      {step.details.map((detail, idx) => (
-                        <li key={idx} className="text-xs  flex items-center">
-                          <div className={`w-1.5 h-1.5 rounded-full bg-gradient-to-r ${step.color} mr-2`}></div>
-                          {detail}
-                        </li>
-                      ))}
-                    </ul>
+                      <ul className="space-y-1 mt-auto">
+                        {step.details.map((detail, idx) => (
+                          <li key={idx} className="text-xs flex items-center">
+                            <div className={`w-1.5 h-1.5 rounded-full bg-gradient-to-r ${step.color} mr-2`}></div>
+                            {detail}
+                          </li>
+                        ))}
+                      </ul>
+                    </Tilt3DCard>
                   </div>
 
                   {/* Arrow */}

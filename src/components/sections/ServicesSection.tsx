@@ -2,6 +2,7 @@
 
 import { motion } from "framer-motion"
 import { useTranslation } from "react-i18next"
+import { Tilt3DCard } from "@/components/ui/tilt-3d-card"
 import { getServices } from "@/constants/servicesData"
 import { useMemo } from "react"
 
@@ -76,37 +77,38 @@ export default function ServicesSection() {
             <motion.div
               key={service.title}
               variants={item}
-              whileHover={{ y: -5, scale: 1.02 }}
-              className="group relative  backdrop-blur-sm border border-gray-800 rounded-2xl p-6 hover:bg-gray-800/50 transition-all duration-300"
+              className="h-full"
             >
-              <div className="absolute inset-0 rounded-2xl opacity-0 group-hover:opacity-20 transition-opacity duration-500">
-                <div className={`absolute inset-0 bg-gradient-to-br ${service.color} rounded-2xl`}></div>
-              </div>
-
-              <div className="relative z-10">
-                <div className={`w-16 h-16 rounded-lg bg-gradient-to-br ${service.color} flex items-center justify-center mb-6 text-white`}>
-                  {service.icon}
+              <Tilt3DCard maxTilt={18} className="group relative backdrop-blur-md bg-white/60 dark:bg-gray-900/50 border border-gray-200 dark:border-gray-800 rounded-2xl p-6 hover:shadow-2xl hover:shadow-blue-500/10 transition-all duration-300">
+                <div className="absolute inset-0 rounded-2xl opacity-0 group-hover:opacity-20 transition-opacity duration-500">
+                  <div className={`absolute inset-0 bg-gradient-to-br ${service.color} rounded-2xl`}></div>
                 </div>
 
-                <h3 className="text-xl font-bold mb-3 dark:text-white text-black group-hover:translate-x-1 transition-transform duration-300">
-                  {service.title}
-                </h3>
+                <div className="relative z-10" style={{ transform: "translateZ(48px)" }}>
+                  <div className={`w-16 h-16 rounded-lg bg-gradient-to-br ${service.color} flex items-center justify-center mb-6 text-white shadow-xl`}>
+                    {service.icon}
+                  </div>
 
-                <p className="dark:text-white text-black mb-6 leading-relaxed">
-                  {service.description}
-                </p>
+                  <h3 className="text-xl font-bold mb-3 dark:text-white text-black group-hover:translate-x-1 transition-transform duration-300">
+                    {service.title}
+                  </h3>
 
-                <div className="space-y-2">
-                  {service.features.map((feature, idx) => (
-                    <div key={idx} className={`flex items-center text-sm ${service.color}`}>
-                      <div className={`w-2 h-2 rounded-full bg-gradient-to-r ${service.color} mr-3`}></div>
-                      {feature}
-                    </div>
-                  ))}
+                  <p className="dark:text-gray-300 text-gray-700 mb-6 leading-relaxed">
+                    {service.description}
+                  </p>
+
+                  <div className="space-y-2">
+                    {service.features.map((feature, idx) => (
+                      <div key={idx} className={`flex items-center text-sm ${service.color}`}>
+                        <div className={`w-2 h-2 rounded-full bg-gradient-to-r ${service.color} mr-3`}></div>
+                        {feature}
+                      </div>
+                    ))}
+                  </div>
+
+                  <div className={`absolute bottom-0 left-0 h-1 transition-all duration-500 bg-gradient-to-r ${service.color} group-hover:w-full w-0`}></div>
                 </div>
-
-                <div className={`absolute bottom-0 left-0 h-1 transition-all duration-500 bg-gradient-to-r ${service.color} group-hover:w-full w-0`}></div>
-              </div>
+              </Tilt3DCard>
             </motion.div>
           ))}
         </motion.div>

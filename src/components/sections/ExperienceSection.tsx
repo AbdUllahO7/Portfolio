@@ -4,6 +4,7 @@ import { motion } from "framer-motion"
 import { useTranslation } from "react-i18next"
 import { Briefcase, Calendar, MapPin, Sparkles } from "lucide-react"
 import { useMemo } from "react"
+import { Tilt3DCard } from "@/components/ui/tilt-3d-card"
 
 const rolesKeys = ["onpoint", "zimam", "idigitek", "freelance"]
 
@@ -144,10 +145,10 @@ export default function ExperienceSection() {
 
                   {/* Card Section */}
                   <div className="w-full md:w-1/2 ps-12 md:ps-8 md:pe-8 flex">
-                    <motion.div
-                      whileHover={{ y: -5, scale: 1.01 }}
-                      transition={{ duration: 0.2 }}
-                      className="flex-1 group relative backdrop-blur-md bg-white/40 dark:bg-gray-950/40 border border-gray-200/80 dark:border-gray-800/80 rounded-2xl p-6 md:p-8 hover:bg-white/80 dark:hover:bg-gray-950/80 transition-all duration-300 shadow-[0_4px_30px_rgba(0,0,0,0.03)] dark:shadow-[0_4px_30px_rgba(0,0,0,0.2)] overflow-hidden"
+                    <Tilt3DCard
+                      maxTilt={6}
+                      glareOpacity={0.12}
+                      className="flex-1 group relative backdrop-blur-md bg-white/50 dark:bg-gray-950/50 border border-gray-200/80 dark:border-gray-800/80 rounded-2xl p-6 md:p-8 hover:bg-white/85 dark:hover:bg-gray-950/85 transition-all duration-300 shadow-[0_8px_30px_rgba(0,0,0,0.06)] dark:shadow-[0_8px_30px_rgba(0,0,0,0.3)] overflow-hidden"
                     >
                       {/* Left glowing border decoration */}
                       <div className={`absolute top-0 start-0 bottom-0 w-[4px] bg-gradient-to-b ${role.color}`} />
@@ -192,7 +193,7 @@ export default function ExperienceSection() {
                           <Sparkles className="w-5 h-5 text-gray-400" />
                         </div>
                       </div>
-                    </motion.div>
+                    </Tilt3DCard>
                   </div>
                 </motion.div>
               )
