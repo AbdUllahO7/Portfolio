@@ -5,7 +5,7 @@ import { useTranslation } from "react-i18next"
 import { Briefcase, Calendar, MapPin, Sparkles } from "lucide-react"
 import { useMemo } from "react"
 
-const rolesKeys = ["zimam", "idigitek", "freelance"]
+const rolesKeys = ["onpoint", "zimam", "idigitek", "freelance"]
 
 export default function ExperienceSection() {
   const { t } = useTranslation()
@@ -20,11 +20,13 @@ export default function ExperienceSection() {
       duration: t(`experience.roles.${key}.duration`),
       bullets: t(`experience.roles.${key}.bullets`, { returnObjects: true }) as string[],
       color:
-        key === "zimam"
-          ? "from-blue-500 to-indigo-600"
-          : key === "idigitek"
-            ? "from-purple-500 to-pink-600"
-            : "from-teal-400 to-emerald-600",
+        key === "onpoint"
+          ? "from-cyan-500 to-blue-600"
+          : key === "zimam"
+            ? "from-blue-500 to-indigo-600"
+            : key === "idigitek"
+              ? "from-purple-500 to-pink-600"
+              : "from-teal-400 to-emerald-600",
     }))
   }, [t])
 
@@ -153,10 +155,14 @@ export default function ExperienceSection() {
                       <div className="relative z-10 flex flex-col h-full text-start">
                         {/* Header Details */}
                         <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-2 mb-4">
-                          <span className="text-xs font-semibold tracking-wider text-gray-400 flex items-center gap-1.5 uppercase">
-                            <Calendar className="w-3.5 h-3.5" />
-                            {role.duration}
-                          </span>
+                          {role.duration ? (
+                            <span className="text-xs font-semibold tracking-wider text-gray-400 flex items-center gap-1.5 uppercase">
+                              <Calendar className="w-3.5 h-3.5" />
+                              {role.duration}
+                            </span>
+                          ) : (
+                            <span />
+                          )}
                           <span className={`inline-flex items-center gap-1 px-2.5 py-0.5 rounded-full text-xs font-medium bg-gradient-to-r ${role.color} text-white shadow-sm shadow-black/5`}>
                             <MapPin className="w-3 h-3" />
                             {role.type}

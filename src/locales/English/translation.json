@@ -1,34 +1,33 @@
 {
-
-    "header": {
-      "title": "Abdullah",
-      "subtitle": "Software Engineer",
-      "navigation": {
-        "home": "Home",
-        "about": "About",
-        "services": "Services",
-        "techStack": "Tech Stack",
-        "experience": "Experience",
-        "caseStudies": "Case Studies",
-        "projects": "Projects",
-        "process": "Process",
-        "skills": "Skills",
-        "contact": "Contact"
-      },
-      "cta": {
-        "letsTalk": "Let's Talk",
-        "emailMe": "Email Me"
-      }
+  "header": {
+    "title": "Abdullah",
+    "subtitle": "Software Engineer",
+    "navigation": {
+      "home": "Home",
+      "about": "About",
+      "services": "Services",
+      "techStack": "Tech Stack",
+      "experience": "Experience",
+      "caseStudies": "Case Studies",
+      "projects": "Projects",
+      "process": "Process",
+      "skills": "Skills",
+      "contact": "Contact"
     },
-    "hero": {
-      "greeting": "Hi, I'm",
-      "name": "Abdullah ALHASAN",
-      "title": "Software Engineer",
-      "subtitle": "Building innovative solutions with modern technology",
-      "description": "Passionate about creating exceptional digital experiences through clean code and thoughtful design.",
-      "downloadCV": "Download CV"
-    },
-    "services": {
+    "cta": {
+      "letsTalk": "Let's Talk",
+      "emailMe": "Email Me"
+    }
+  },
+  "hero": {
+    "greeting": "Hi, I'm",
+    "name": "Abdullah ALHASAN",
+    "title": "Software Engineer",
+    "subtitle": "Building innovative solutions with modern technology",
+    "description": "Passionate about creating exceptional digital experiences through clean code and thoughtful design.",
+    "downloadCV": "Download CV"
+  },
+  "services": {
     "softwareManagement": {
       "title": "Software Management",
       "description": "Overseeing software development, deployment, and maintenance efficiently."
@@ -38,94 +37,124 @@
       "description": "Developing both front-end and back-end for web applications."
     },
     "applicationsFullStack": {
-      "title": "Applications Full Stack", 
+      "title": "Applications Full Stack",
       "description": "Building and managing complete applications from UI to server."
     },
     "databaseManager": {
       "title": "Database Manager",
       "description": "Organizing, managing, and optimizing databases effectively."
     }
+  },
+  "features": {
+    "sectionTitle": "My Expertise",
+    "sectionDescription": "Delivering innovative software solutions with expertise in development and design.",
+    "innovativeIdeas": {
+      "title": "Innovative Ideas",
+      "description": "I bring innovative ideas to the table, pushing boundaries in software development."
     },
-    "features": {
-      "sectionTitle": "My Expertise",
-      "sectionDescription": "Delivering innovative software solutions with expertise in development and design.",
-      "innovativeIdeas": {
-        "title": "Innovative Ideas",
-        "description": "I bring innovative ideas to the table, pushing boundaries in software development."
-      },
-      "software": {
-        "title": "Software",
-        "description": "In software engineering, I leverage cutting-edge technologies to create robust and scalable solutions."
-      },
-      "management": {
-        "title": "Management",
-        "description": "In software management, I excel in coordinating teams and optimizing workflows."
-      },
-      "graphicDesign": {
-        "title": "Graphic Design",
-        "description": "My expertise in graphic design ensures visually appealing and impactful projects."
-      },
-      "application": {
-        "title": "Application",
-        "description": "I specialize in developing user-friendly and efficient software applications."
-      },
-      "security": {
-        "title": "Security",
-        "description": "I prioritize security measures in all software projects, ensuring data integrity and user privacy."
-      },
-      "cloudComputing": {
-        "title": "Cloud Computing",
-        "description": "I harness the power of cloud platforms to deploy scalable and high-performing applications."
-      },
-      "dataAnalysis": {
-        "title": "Data Analysis",
-        "description": "I utilize data analytics to derive actionable insights and drive informed decision-making."
-      }
+    "software": {
+      "title": "Software",
+      "description": "In software engineering, I leverage cutting-edge technologies to create robust and scalable solutions."
     },
-    "servicesSection": {
+    "management": {
+      "title": "Management",
+      "description": "In software management, I excel in coordinating teams and optimizing workflows."
+    },
+    "graphicDesign": {
+      "title": "Graphic Design",
+      "description": "My expertise in graphic design ensures visually appealing and impactful projects."
+    },
+    "application": {
+      "title": "Application",
+      "description": "I specialize in developing user-friendly and efficient software applications."
+    },
+    "security": {
+      "title": "Security",
+      "description": "I prioritize security measures in all software projects, ensuring data integrity and user privacy."
+    },
+    "cloudComputing": {
+      "title": "Cloud Computing",
+      "description": "I harness the power of cloud platforms to deploy scalable and high-performing applications."
+    },
+    "dataAnalysis": {
+      "title": "Data Analysis",
+      "description": "I utilize data analytics to derive actionable insights and drive informed decision-making."
+    }
+  },
+  "servicesSection": {
     "sectionTitle": "Services I Offer",
     "sectionDescription": "Comprehensive software solutions tailored to your business needs. From concept to deployment, I deliver high-quality applications that drive results.",
     "fullStackWeb": {
       "title": "Full Stack Web Development",
       "description": "Complete web applications using React, Next.js, Node.js, Laravel, and .NET",
-      "features": ["Responsive Design", "API Integration", "Database Design", "Performance Optimization"]
+      "features": [
+        "Responsive Design",
+        "API Integration",
+        "Database Design",
+        "Performance Optimization"
+      ]
     },
     "mobileApp": {
       "title": "Mobile App Development",
       "description": "Cross-platform mobile apps with React Native and modern frameworks",
-      "features": ["iOS & Android", "Native Performance", "Push Notifications", "Offline Support"]
+      "features": [
+        "iOS & Android",
+        "Native Performance",
+        "Push Notifications",
+        "Offline Support"
+      ]
     },
     "databaseManagement": {
       "title": "Database Management",
       "description": "Efficient database design, optimization, and management solutions",
-      "features": ["MongoDB", "PostgreSQL", "MySQL", "Data Migration"]
+      "features": [
+        "MongoDB",
+        "PostgreSQL",
+        "MySQL",
+        "Data Migration"
+      ]
     },
     "cloudSolutions": {
       "title": "Cloud Solutions",
       "description": "Scalable cloud architecture and deployment strategies",
-      "features": ["AWS", "Firebase", "Docker", "CI/CD Pipelines"]
+      "features": [
+        "AWS",
+        "Firebase",
+        "Docker",
+        "CI/CD Pipelines"
+      ]
     },
     "uiUxDesign": {
       "title": "UI/UX Design",
       "description": "Modern, user-friendly interfaces with great user experience",
-      "features": ["Figma Design", "Tailwind CSS", "Material-UI", "Interactive Prototypes"]
+      "features": [
+        "Figma Design",
+        "Tailwind CSS",
+        "Material-UI",
+        "Interactive Prototypes"
+      ]
     },
     "systemIntegration": {
       "title": "System Integration",
       "description": "Seamless integration with third-party services and APIs",
-      "features": ["Payment Gateways", "Social Media APIs", "CRM Integration", "Custom APIs"]
+      "features": [
+        "Payment Gateways",
+        "Social Media APIs",
+        "CRM Integration",
+        "Custom APIs"
+      ]
     },
     "cta": {
       "description": "Ready to bring your project to life?",
       "button": "Get Started Today"
     }
-    },
-    "techStack": {
+  },
+  "techStack": {
     "sectionTitle": "Technology Stack",
     "sectionDescription": "Cutting-edge technologies and tools I use to build exceptional software solutions",
     "categories": {
       "frontend": "Frontend",
-      "backend": "Backend", 
+      "backend": "Backend",
       "mobile": "Mobile",
       "database": "Database",
       "tools": "Tools & Cloud"
@@ -136,8 +165,8 @@
       "yearsExperience": "Years Experience",
       "happyClients": "Happy Clients"
     }
-    },
-    "caseStudies": {
+  },
+  "caseStudies": {
     "sectionTitle": "Case Studies",
     "sectionDescription": "Deep dive into real projects I've delivered. See the challenges, solutions, and results achieved for my clients.",
     "labels": {
@@ -325,8 +354,8 @@
       "description": "Every project is unique, but the approach remains consistent: understanding your needs, crafting the right solution, and delivering exceptional results.",
       "button": "Start Your Project"
     }
-    },
-    "timeline": {
+  },
+  "timeline": {
     "sectionTitle": "My Professional Journey",
     "sectionDescription": "Explore my career timeline and the key projects I've worked on throughout my professional journey. Each project represents a milestone in my growth as a software engineer.",
     "visitButton": "Visit",
@@ -370,54 +399,66 @@
         "description1": "Built and launched Aceternity UI and Aceternity UI Pro from scratch, Full Stack Project"
       }
     }
-    },
-    "experience": {
-      "sectionTitle": "Work Experience",
-      "sectionDescription": "My professional journey and corporate work experience building production systems.",
-      "roles": {
-        "zimam": {
-          "role": "Full Stack Engineer",
-          "company": "Zimam Company (Saudi Arabia)",
-          "type": "Remote",
-          "duration": "January 2026 - Present",
-          "bullets": [
-            "Architected and engineered a large-scale enterprise Pilgrim Management & Logistics Portal for the Saudi Ministry of Hajj and Umrah (وزارة الحج والعمرة) using Vue.js for the frontend and Laravel for the backend.",
-            "Built secure, optimized RESTful APIs and background job queues (Redis) in Laravel to handle high-concurrency requests and asynchronous tasks under heavy load.",
-            "Developed a highly interactive SPA (Single Page Application) frontend with Vue.js, dynamic data tables, wizard-like registration flows, and multi-language support.",
-            "Collaborated with team leads to design database schemas (MySQL/PostgreSQL), implementing indexing and query optimizations to process thousands of pilgrim profiles efficiently.",
-            "Integrated government authentication APIs and SMS notification gateways, ensuring full compliance with security policies and performance standards."
-          ]
-        },
-        "idigitek": {
-          "role": "Software Engineer",
-          "company": "Idigitek Company (Turkey)",
-          "type": "On Site",
-          "duration": "January 2025 - 2026",
-          "bullets": [
-            "Develop and maintain full-stack web applications using modern JavaScript frameworks and backend technologies",
-            "Collaborate with cross-functional teams to design, develop, and deploy scalable software solutions",
-            "Implement responsive frontend interfaces and robust backend APIs to support business requirements",
-            "Participate in code reviews, testing, and debugging to ensure high-quality software delivery",
-            "Work with databases, server infrastructure, and cloud services to optimize application performance",
-            "Contribute to technical documentation and knowledge sharing within the development team"
-          ]
-        },
-        "freelance": {
-          "role": "Full Stack App Developer",
-          "company": "Freelance",
-          "type": "Remote",
-          "duration": "January 2023 - 2025",
-          "bullets": [
-            "Develop cross-platform mobile applications using React Native and Flutter",
-            "Build scalable and performant web applications from UI design to backend services",
-            "Integrate APIs, manage databases, and deploy applications across iOS and Android platforms",
-            "Collaborate in fast-paced environments using agile methodologies and version control",
-            "Deliver high-quality solutions that meet client requirements and deadlines"
-          ]
-        }
+  },
+  "experience": {
+    "sectionTitle": "Work Experience",
+    "sectionDescription": "My professional journey and corporate work experience building production systems.",
+    "roles": {
+      "onpoint": {
+        "role": "Frontend / Full Stack Engineer",
+        "company": "OnPoint (Kuwait)",
+        "type": "Remote",
+        "duration": "",
+        "bullets": [
+          "Architected and developed 5+ production enterprise web platforms, multi-portal dashboards, and real-time marketplaces using React 19, Next.js, TypeScript, and TailwindCSS.",
+          "Built a 17-module ERP system covering Accounting, CRM, HR, Inventory, E-Commerce, Reservations, and Website Builder using TanStack React Query, React Hook Form, and Recharts.",
+          "Implemented real-time live auction and notification systems integrated with SignalR across 14-module admin dashboards, digital wallets, subscription plans, and 5 user roles.",
+          "Developed a 6-portal platform (Rafeej) with OpenAPI-generated TypeScript types, Zod schema validation, and bilingual (Arabic/English) RTL-ready interfaces using i18next."
+        ]
+      },
+      "zimam": {
+        "role": "Full Stack Engineer",
+        "company": "Zimam Company (Saudi Arabia)",
+        "type": "Remote",
+        "duration": "January 2026 - August 2026",
+        "bullets": [
+          "Architected and engineered a large-scale enterprise Pilgrim Management & Logistics Portal for the Saudi Ministry of Hajj and Umrah (وزارة الحج والعمرة) using Vue.js for the frontend and Laravel for the backend.",
+          "Built secure, optimized RESTful APIs and background job queues (Redis) in Laravel to handle high-concurrency requests and asynchronous tasks under heavy load.",
+          "Developed a highly interactive SPA (Single Page Application) frontend with Vue.js, dynamic data tables, wizard-like registration flows, and multi-language support.",
+          "Collaborated with team leads to design database schemas (MySQL/PostgreSQL), implementing indexing and query optimizations to process thousands of pilgrim profiles efficiently.",
+          "Integrated government authentication APIs and SMS notification gateways, ensuring full compliance with security policies and performance standards."
+        ]
+      },
+      "idigitek": {
+        "role": "Software Engineer",
+        "company": "Idigitek Company (Turkey)",
+        "type": "On Site",
+        "duration": "January 2025 - 2026",
+        "bullets": [
+          "Develop and maintain full-stack web applications using modern JavaScript frameworks and backend technologies",
+          "Collaborate with cross-functional teams to design, develop, and deploy scalable software solutions",
+          "Implement responsive frontend interfaces and robust backend APIs to support business requirements",
+          "Participate in code reviews, testing, and debugging to ensure high-quality software delivery",
+          "Work with databases, server infrastructure, and cloud services to optimize application performance",
+          "Contribute to technical documentation and knowledge sharing within the development team"
+        ]
+      },
+      "freelance": {
+        "role": "Full Stack App Developer",
+        "company": "Freelance",
+        "type": "Remote",
+        "duration": "January 2023 - 2025",
+        "bullets": [
+          "Develop cross-platform mobile applications using React Native and Flutter",
+          "Build scalable and performant web applications from UI design to backend services",
+          "Integrate APIs, manage databases, and deploy applications across iOS and Android platforms",
+          "Collaborate in fast-paced environments using agile methodologies and version control",
+          "Deliver high-quality solutions that meet client requirements and deadlines"
+        ]
       }
-    },
-    "process": {
+    }
+  },
+  "process": {
     "sectionTitle": "My Work Process",
     "sectionDescription": "A systematic approach to deliver exceptional software solutions from concept to completion",
     "steps": {
@@ -494,8 +535,8 @@
       "startProject": "Start a Project",
       "scheduleConsultation": "Schedule Consultation"
     }
-    },
-    "statistics": {
+  },
+  "statistics": {
     "title": "By the Numbers",
     "description": "Here's a snapshot of my journey and achievements in software engineering. Numbers tell a story of dedication, growth, and success.",
     "mainStats": {
@@ -504,7 +545,7 @@
         "description": "Successfully delivered projects across various industries"
       },
       "happyClients": {
-        "label": "Happy Clients", 
+        "label": "Happy Clients",
         "description": "Satisfied clients who trust my expertise"
       },
       "yearsExperience": {
@@ -522,7 +563,7 @@
         "description": "Proficient in end-to-end application development"
       },
       "clientSatisfaction": {
-        "title": "Client Satisfaction", 
+        "title": "Client Satisfaction",
         "description": "Average client satisfaction rating"
       },
       "onTimeDelivery": {
@@ -538,7 +579,7 @@
       "title": "Fun Facts & Metrics",
       "linesOfCode": "Lines of Code Written",
       "coffeeCups": "Coffee Cups",
-      "githubCommits": "GitHub Commits", 
+      "githubCommits": "GitHub Commits",
       "bugsFixed": "Bugs Fixed"
     },
     "quote": {
@@ -546,8 +587,8 @@
       "name": "Abdullah Alhasan",
       "title": "Software Engineer"
     }
-    },
-     "testimonials": {
+  },
+  "testimonials": {
     "client1": {
       "quote": "Abdullah Alhasan's expertise and innovative approach transformed our project. His technical skills and attention to detail are second to none.",
       "name": "Client 1",
@@ -555,7 +596,7 @@
     },
     "client2": {
       "quote": "Working with Abdullah was an absolute pleasure. His ability to solve complex problems and deliver high-quality solutions on time was impressive.",
-      "name": "Client 2", 
+      "name": "Client 2",
       "title": "Software Developer"
     },
     "client3": {
@@ -573,111 +614,110 @@
       "name": "Client 5",
       "title": "Startup Founder"
     }
-    },
-    "skills": {
-  "title": "My Skills & Expertise",
-  "categories": {
-    "frontend": {
-      "title": "Frontend",
-      "description": "Creating responsive and interactive user interfaces"
-    },
-    "backend": {
-      "title": "Backend", 
-      "description": "Building robust server-side applications"
-    },
-    "database": {
-      "title": "Database",
-      "description": "Managing and optimizing data storage"
-    },
-    "tools": {
-      "title": "Tools & Methods",
-      "description": "Using modern tools and methodologies"
-    },
-    "other": {
-      "title": "Other",
-      "description": "Additional skills and competencies"
-    }
   },
-  "skillNames": {
-    "react": "React",
-    "typescript": "TypeScript", 
-    "nextjs": "Next.js",
-    "tailwind": "Tailwind CSS",
-    "javascript": "JavaScript",
-    "htmlcss": "HTML/CSS",
-    "nodejs": "Node.js",
-    "express": "Express",
-    "python": "Python",
-    "django": "Django", 
-    "laravel": "Laravel",
-    "nestjs": "Nest.js",
-    "mongodb": "MongoDB",
-    "postgresql": "PostgreSQL",
-    "mysql": "MySQL",
-    "nosql": "NoSQL",
-    "firebase": "Firebase",
-    "git": "Git",
-    "jira": "Jira", 
-    "figma": "Figma",
-    "notion": "Notion",
-    "testing": "Testing",
-    "restfulapis": "RESTful APIs",
-    "problemsolving": "Problem Solving",
-    "communication": "Communication",
-    "teamleadership": "Team Leadership",
-    "projectmanagement": "Project Management",
-    "uiuxdesign": "UI/UX Design",
-    "performanceoptimization": "Performance Optimization",
-    "github": "GitHub"
-  }
-    },
-    "contact": {
-  "title": "Let's Work Together",
-  "description": "Have a project in mind? I'd love to hear about it. Send me a message and let's start building something amazing together.",
-  "getInTouch": {
-    "title": "Get in Touch",
-    "description": "I'm always open to discussing new opportunities, interesting projects, and creative challenges. Whether you're a startup looking to build your first app or an established company seeking to modernize your systems, I'm here to help."
-  },
-  "contactInfo": {
-    "email": "Email",
-    "phone": "Phone", 
-    "location": "Location",
-    "responseTime": "Response Time",
-    "responseTimeValue": "Within 24 hours"
-  },
-  "whyWorkWithMe": {
-    "title": "Why Work With Me?",
-    "stats": {
-      "projectsDelivered": "Projects Delivered",
-      "clientSatisfaction": "Client Satisfaction", 
-      "yearsExperience": "Years Experience",
-      "technologies": "Technologies"
-    }
-  },
-  "form": {
-    "placeholders": {
-      "name": "Your Name *",
-      "email": "Your Email *",
-      "company": "Company (Optional)",
-      "subject": "Subject *",
-      "message": "Tell me about your project... *"
-    },
-    "projectType": {
-      "label": "Project Type",
-      "options": {
-        "web": "Web Development",
-        "mobile": "Mobile App", 
-        "fullstack": "Full Stack",
-        "consultation": "Consultation",
-        "other": "Other"
+  "skills": {
+    "title": "My Skills & Expertise",
+    "categories": {
+      "frontend": {
+        "title": "Frontend",
+        "description": "Creating responsive and interactive user interfaces"
+      },
+      "backend": {
+        "title": "Backend",
+        "description": "Building robust server-side applications"
+      },
+      "database": {
+        "title": "Database",
+        "description": "Managing and optimizing data storage"
+      },
+      "tools": {
+        "title": "Tools & Methods",
+        "description": "Using modern tools and methodologies"
+      },
+      "other": {
+        "title": "Other",
+        "description": "Additional skills and competencies"
       }
     },
-    "buttons": {
-      "send": "Send Message",
-      "sending": "Sending..."
-    },
-    "successMessage": "Thank you for your message! I'll get back to you soon."
-  }
+    "skillNames": {
+      "react": "React",
+      "typescript": "TypeScript",
+      "nextjs": "Next.js",
+      "tailwind": "Tailwind CSS",
+      "javascript": "JavaScript",
+      "htmlcss": "HTML/CSS",
+      "nodejs": "Node.js",
+      "express": "Express",
+      "python": "Python",
+      "django": "Django",
+      "laravel": "Laravel",
+      "nestjs": "Nest.js",
+      "mongodb": "MongoDB",
+      "postgresql": "PostgreSQL",
+      "mysql": "MySQL",
+      "nosql": "NoSQL",
+      "firebase": "Firebase",
+      "git": "Git",
+      "jira": "Jira",
+      "figma": "Figma",
+      "notion": "Notion",
+      "testing": "Testing",
+      "restfulapis": "RESTful APIs",
+      "problemsolving": "Problem Solving",
+      "communication": "Communication",
+      "teamleadership": "Team Leadership",
+      "projectmanagement": "Project Management",
+      "uiuxdesign": "UI/UX Design",
+      "performanceoptimization": "Performance Optimization",
+      "github": "GitHub"
     }
- 
+  },
+  "contact": {
+    "title": "Let's Work Together",
+    "description": "Have a project in mind? I'd love to hear about it. Send me a message and let's start building something amazing together.",
+    "getInTouch": {
+      "title": "Get in Touch",
+      "description": "I'm always open to discussing new opportunities, interesting projects, and creative challenges. Whether you're a startup looking to build your first app or an established company seeking to modernize your systems, I'm here to help."
+    },
+    "contactInfo": {
+      "email": "Email",
+      "phone": "Phone",
+      "location": "Location",
+      "responseTime": "Response Time",
+      "responseTimeValue": "Within 24 hours"
+    },
+    "whyWorkWithMe": {
+      "title": "Why Work With Me?",
+      "stats": {
+        "projectsDelivered": "Projects Delivered",
+        "clientSatisfaction": "Client Satisfaction",
+        "yearsExperience": "Years Experience",
+        "technologies": "Technologies"
+      }
+    },
+    "form": {
+      "placeholders": {
+        "name": "Your Name *",
+        "email": "Your Email *",
+        "company": "Company (Optional)",
+        "subject": "Subject *",
+        "message": "Tell me about your project... *"
+      },
+      "projectType": {
+        "label": "Project Type",
+        "options": {
+          "web": "Web Development",
+          "mobile": "Mobile App",
+          "fullstack": "Full Stack",
+          "consultation": "Consultation",
+          "other": "Other"
+        }
+      },
+      "buttons": {
+        "send": "Send Message",
+        "sending": "Sending..."
+      },
+      "successMessage": "Thank you for your message! I'll get back to you soon."
+    }
+  }
 }

@@ -1,34 +1,33 @@
 {
-
-    "header": {
-      "title": "Abdullah",
-      "subtitle": "Yazılım Mühendisi",
-      "navigation": {
-        "home": "Ana Sayfa",
-        "about": "Hakkında",
-        "services": "Hizmetler",
-        "techStack": "Teknoloji Yığını",
-        "experience": "Deneyim",
-        "caseStudies": "Vaka Çalışmaları",
-        "projects": "Projeler",
-        "process": "Süreç",
-        "skills": "Yetenekler",
-        "contact": "İletişim"
-      },
-      "cta": {
-        "letsTalk": "Konuşalım",
-        "emailMe": "E-posta Gönder"
-      }
+  "header": {
+    "title": "Abdullah",
+    "subtitle": "Yazılım Mühendisi",
+    "navigation": {
+      "home": "Ana Sayfa",
+      "about": "Hakkında",
+      "services": "Hizmetler",
+      "techStack": "Teknoloji Yığını",
+      "experience": "Deneyim",
+      "caseStudies": "Vaka Çalışmaları",
+      "projects": "Projeler",
+      "process": "Süreç",
+      "skills": "Yetenekler",
+      "contact": "İletişim"
     },
-    "hero": {
-      "greeting": "Merhaba, ben",
-      "name": "Abdullah ALHASAN",
-      "title": "Yazılım Mühendisi",
-      "subtitle": "Modern teknoloji ile yenilikçi çözümler geliştirme",
-      "description": "Temiz kod ve düşünceli tasarım yoluyla olağanüstü dijital deneyimler yaratma konusunda tutkulu.",
-      "downloadCV": "CV İndir"
-    },
-    "services": {
+    "cta": {
+      "letsTalk": "Konuşalım",
+      "emailMe": "E-posta Gönder"
+    }
+  },
+  "hero": {
+    "greeting": "Merhaba, ben",
+    "name": "Abdullah ALHASAN",
+    "title": "Yazılım Mühendisi",
+    "subtitle": "Modern teknoloji ile yenilikçi çözümler geliştirme",
+    "description": "Temiz kod ve düşünceli tasarım yoluyla olağanüstü dijital deneyimler yaratma konusunda tutkulu.",
+    "downloadCV": "CV İndir"
+  },
+  "services": {
     "softwareManagement": {
       "title": "Yazılım Yönetimi",
       "description": "Yazılım geliştirme, dağıtım ve bakımını verimli bir şekilde denetleme."
@@ -45,82 +44,112 @@
       "title": "Veritabanı Yöneticisi",
       "description": "Veritabanlarını etkili bir şekilde organize etme, yönetme ve optimize etme."
     }
+  },
+  "features": {
+    "sectionTitle": "Uzmanlığım",
+    "sectionDescription": "Geliştirme ve tasarımdaki uzmanlıkla yenilikçi yazılım çözümleri sunuyorum.",
+    "innovativeIdeas": {
+      "title": "Yenilikçi Fikirler",
+      "description": "Yazılım geliştirmede sınırları zorlayan yenilikçi fikirler getiriyorum."
     },
-    "features": {
-      "sectionTitle": "Uzmanlığım",
-      "sectionDescription": "Geliştirme ve tasarımdaki uzmanlıkla yenilikçi yazılım çözümleri sunuyorum.",
-      "innovativeIdeas": {
-        "title": "Yenilikçi Fikirler",
-        "description": "Yazılım geliştirmede sınırları zorlayan yenilikçi fikirler getiriyorum."
-      },
-      "software": {
-        "title": "Yazılım",
-        "description": "Yazılım mühendisliğinde, sağlam ve ölçeklenebilir çözümler oluşturmak için en son teknolojileri kullanıyorum."
-      },
-      "management": {
-        "title": "Yönetim",
-        "description": "Yazılım yönetiminde, takımları koordine etme ve iş akışlarını optimize etmede üstünüm."
-      },
-      "graphicDesign": {
-        "title": "Grafik Tasarım",
-        "description": "Grafik tasarımdaki uzmanlığım, görsel olarak çekici ve etkili projeler sağlar."
-      },
-      "application": {
-        "title": "Uygulama",
-        "description": "Kullanıcı dostu ve verimli yazılım uygulamaları geliştirme konusunda uzmanım."
-      },
-      "security": {
-        "title": "Güvenlik",
-        "description": "Tüm yazılım projelerinde güvenlik önlemlerini önceleyerek veri bütünlüğü ve kullanıcı gizliliğini sağlarım."
-      },
-      "cloudComputing": {
-        "title": "Bulut Bilişim",
-        "description": "Ölçeklenebilir ve yüksek performanslı uygulamalar dağıtmak için bulut platformlarının gücünden yararlanıyorum."
-      },
-      "dataAnalysis": {
-        "title": "Veri Analizi",
-        "description": "Uygulanabilir içgörüler elde etmek ve bilinçli karar vermeyi desteklemek için veri analitiği kullanıyorum."
-      }
+    "software": {
+      "title": "Yazılım",
+      "description": "Yazılım mühendisliğinde, sağlam ve ölçeklenebilir çözümler oluşturmak için en son teknolojileri kullanıyorum."
     },
-    "servicesSection": {
-        "sectionTitle": "Sunduğum Hizmetler",
-        "sectionDescription": "İş ihtiyaçlarınıza özel kapsamlı yazılım çözümleri. Konseptten dağıtıma kadar sonuç getiren yüksek kaliteli uygulamalar sunuyorum.",
-        "fullStackWeb": {
-          "title": "Full Stack Web Geliştirme",
-          "description": "React, Next.js, Node.js, Laravel ve .NET kullanarak eksiksiz web uygulamaları",
-          "features": ["Duyarlı Tasarım", "API Entegrasyonu", "Veritabanı Tasarımı", "Performans Optimizasyonu"]
-        },
-        "mobileApp": {
-          "title": "Mobil Uygulama Geliştirme",
-          "description": "React Native ve modern çerçevelerle çapraz platform mobil uygulamalar",
-          "features": ["iOS ve Android", "Doğal Performans", "Push Bildirimleri", "Çevrimdışı Destek"]
-        },
-        "databaseManagement": {
-          "title": "Veritabanı Yönetimi",
-          "description": "Verimli veritabanı tasarımı, optimizasyonu ve yönetim çözümleri",
-          "features": ["MongoDB", "PostgreSQL", "MySQL", "Veri Taşıma"]
-        },
-        "cloudSolutions": {
-          "title": "Bulut Çözümleri",
-          "description": "Ölçeklenebilir bulut mimarisi ve dağıtım stratejileri",
-          "features": ["AWS", "Firebase", "Docker", "CI/CD Pipeline'ları"]
-        },
-        "uiUxDesign": {
-          "title": "UI/UX Tasarım",
-          "description": "Harika kullanıcı deneyimi ile modern, kullanıcı dostu arayüzler",
-          "features": ["Figma Tasarım", "Tailwind CSS", "Material-UI", "Etkileşimli Prototipler"]
-        },
-        "systemIntegration": {
-          "title": "Sistem Entegrasyonu",
-          "description": "Üçüncü taraf hizmetler ve API'lar ile sorunsuz entegrasyon",
-          "features": ["Ödeme Geçitleri", "Sosyal Medya API'ları", "CRM Entegrasyonu", "Özel API'lar"]
-        },
-        "cta": {
-          "description": "Projenizi hayata geçirmeye hazır mısınız?",
-          "button": "Bugün Başlayın"
-        }
+    "management": {
+      "title": "Yönetim",
+      "description": "Yazılım yönetiminde, takımları koordine etme ve iş akışlarını optimize etmede üstünüm."
     },
-    "techStack": {
+    "graphicDesign": {
+      "title": "Grafik Tasarım",
+      "description": "Grafik tasarımdaki uzmanlığım, görsel olarak çekici ve etkili projeler sağlar."
+    },
+    "application": {
+      "title": "Uygulama",
+      "description": "Kullanıcı dostu ve verimli yazılım uygulamaları geliştirme konusunda uzmanım."
+    },
+    "security": {
+      "title": "Güvenlik",
+      "description": "Tüm yazılım projelerinde güvenlik önlemlerini önceleyerek veri bütünlüğü ve kullanıcı gizliliğini sağlarım."
+    },
+    "cloudComputing": {
+      "title": "Bulut Bilişim",
+      "description": "Ölçeklenebilir ve yüksek performanslı uygulamalar dağıtmak için bulut platformlarının gücünden yararlanıyorum."
+    },
+    "dataAnalysis": {
+      "title": "Veri Analizi",
+      "description": "Uygulanabilir içgörüler elde etmek ve bilinçli karar vermeyi desteklemek için veri analitiği kullanıyorum."
+    }
+  },
+  "servicesSection": {
+    "sectionTitle": "Sunduğum Hizmetler",
+    "sectionDescription": "İş ihtiyaçlarınıza özel kapsamlı yazılım çözümleri. Konseptten dağıtıma kadar sonuç getiren yüksek kaliteli uygulamalar sunuyorum.",
+    "fullStackWeb": {
+      "title": "Full Stack Web Geliştirme",
+      "description": "React, Next.js, Node.js, Laravel ve .NET kullanarak eksiksiz web uygulamaları",
+      "features": [
+        "Duyarlı Tasarım",
+        "API Entegrasyonu",
+        "Veritabanı Tasarımı",
+        "Performans Optimizasyonu"
+      ]
+    },
+    "mobileApp": {
+      "title": "Mobil Uygulama Geliştirme",
+      "description": "React Native ve modern çerçevelerle çapraz platform mobil uygulamalar",
+      "features": [
+        "iOS ve Android",
+        "Doğal Performans",
+        "Push Bildirimleri",
+        "Çevrimdışı Destek"
+      ]
+    },
+    "databaseManagement": {
+      "title": "Veritabanı Yönetimi",
+      "description": "Verimli veritabanı tasarımı, optimizasyonu ve yönetim çözümleri",
+      "features": [
+        "MongoDB",
+        "PostgreSQL",
+        "MySQL",
+        "Veri Taşıma"
+      ]
+    },
+    "cloudSolutions": {
+      "title": "Bulut Çözümleri",
+      "description": "Ölçeklenebilir bulut mimarisi ve dağıtım stratejileri",
+      "features": [
+        "AWS",
+        "Firebase",
+        "Docker",
+        "CI/CD Pipeline'ları"
+      ]
+    },
+    "uiUxDesign": {
+      "title": "UI/UX Tasarım",
+      "description": "Harika kullanıcı deneyimi ile modern, kullanıcı dostu arayüzler",
+      "features": [
+        "Figma Tasarım",
+        "Tailwind CSS",
+        "Material-UI",
+        "Etkileşimli Prototipler"
+      ]
+    },
+    "systemIntegration": {
+      "title": "Sistem Entegrasyonu",
+      "description": "Üçüncü taraf hizmetler ve API'lar ile sorunsuz entegrasyon",
+      "features": [
+        "Ödeme Geçitleri",
+        "Sosyal Medya API'ları",
+        "CRM Entegrasyonu",
+        "Özel API'lar"
+      ]
+    },
+    "cta": {
+      "description": "Projenizi hayata geçirmeye hazır mısınız?",
+      "button": "Bugün Başlayın"
+    }
+  },
+  "techStack": {
     "sectionTitle": "Teknoloji Yığını",
     "sectionDescription": "Mükemmel yazılım çözümleri oluşturmak için kullandığım son teknoloji araçlar ve teknolojiler",
     "categories": {
@@ -136,8 +165,8 @@
       "yearsExperience": "Yıllık Deneyim",
       "happyClients": "Mutlu Müşteriler"
     }
-    },
-    "caseStudies": {
+  },
+  "caseStudies": {
     "sectionTitle": "Vaka Çalışmaları",
     "sectionDescription": "Teslim ettiğim gerçek projelere derinlemesine bakış. Müşterilerim için karşılaştığım zorlukları, çözümleri ve elde edilen sonuçları görün.",
     "labels": {
@@ -325,8 +354,8 @@
       "description": "Her proje benzersizdir, ancak yaklaşım tutarlı kalır: ihtiyaçlarınızı anlama, doğru çözümü oluşturma ve olağanüstü sonuçlar sunma.",
       "button": "Projenizi Başlatın"
     }
-    },
-    "timeline": {
+  },
+  "timeline": {
     "sectionTitle": "Profesyonel Yolculuğum",
     "sectionDescription": "Profesyonel yolculuğum boyunca çalıştığım kariyar zaman çizelgemi ve temel projeleri keşfedin. Her proje, yazılım mühendisi olarak büyümemde bir dönüm noktasını temsil ediyor.",
     "visitButton": "Ziyaret Et",
@@ -370,8 +399,8 @@
         "description1": "Aceternity UI ve Aceternity UI Pro'yu sıfırdan inşa ettim ve başlattım, Full Stack Proje"
       }
     }
-    },
-    "process": {
+  },
+  "process": {
     "sectionTitle": "Çalışma Sürecim",
     "sectionDescription": "Konseptten tamamlanmaya kadar olağanüstü yazılım çözümleri sunmak için sistematik bir yaklaşım",
     "steps": {
@@ -448,8 +477,8 @@
       "startProject": "Proje Başlat",
       "scheduleConsultation": "Danışmanlık Planla"
     }
-    },
-    "statistics": {
+  },
+  "statistics": {
     "title": "Rakamlarla",
     "description": "Yazılım mühendisliğindeki yolculuğumun ve başarılarımın bir özeti. Rakamlar adanmışlık, büyüme ve başarının hikayesini anlatır.",
     "mainStats": {
@@ -500,8 +529,8 @@
       "name": "Abdullah Alhasan",
       "title": "Yazılım Mühendisi"
     }
-    },
-    "testimonials": {
+  },
+  "testimonials": {
     "client1": {
       "quote": "Abdullah Alhasan'ın uzmanlığı ve yenilikçi yaklaşımı projemizi dönüştürdü. Teknik becerileri ve detaylara olan ilgisi benzersiz.",
       "name": "Müşteri 1",
@@ -527,121 +556,133 @@
       "name": "Müşteri 5",
       "title": "Startup Kurucusu"
     }
-    },
-    "skills": {
-  "title": "Becerilerim ve Uzmanlığım",
-  "categories": {
-    "frontend": {
-      "title": "Frontend",
-      "description": "Duyarlı ve etkileşimli kullanıcı arayüzleri oluşturma"
-    },
-    "backend": {
-      "title": "Backend",
-      "description": "Sağlam sunucu tarafı uygulamaları geliştirme"
-    },
-    "database": {
-      "title": "Veritabanı", 
-      "description": "Veri depolama yönetimi ve optimizasyonu"
-    },
-    "tools": {
-      "title": "Araçlar ve Yöntemler",
-      "description": "Modern araçlar ve metodolojiler kullanma"
-    },
-    "other": {
-      "title": "Diğer",
-      "description": "Ek beceriler ve yetkinlikler"
-    }
   },
-  "skillNames": {
-    "react": "React",
-    "typescript": "TypeScript",
-    "nextjs": "Next.js",
-    "tailwind": "Tailwind CSS", 
-    "javascript": "JavaScript",
-    "htmlcss": "HTML/CSS",
-    "nodejs": "Node.js",
-    "express": "Express",
-    "python": "Python",
-    "django": "Django",
-    "laravel": "Laravel",
-    "nestjs": "Nest.js",
-    "mongodb": "MongoDB",
-    "postgresql": "PostgreSQL",
-    "mysql": "MySQL",
-    "nosql": "NoSQL",
-    "firebase": "Firebase",
-    "git": "Git",
-    "jira": "Jira",
-    "figma": "Figma",
-    "notion": "Notion",
-    "testing": "Test",
-    "restfulapis": "RESTful APIs",
-    "problemsolving": "Problem Çözme",
-    "communication": "İletişim",
-    "teamleadership": "Takım Liderliği", 
-    "projectmanagement": "Proje Yönetimi",
-    "uiuxdesign": "UI/UX Tasarım",
-    "performanceoptimization": "Performans Optimizasyonu",
-    "github": "GitHub"
-  }
-    },
-    "contact": {
-  "title": "Birlikte Çalışalım",
-  "description": "Aklınızda bir proje mi var? Bunu duymak isterim. Bana bir mesaj gönderin ve birlikte harika bir şey inşa etmeye başlayalım.",
-  "getInTouch": {
-    "title": "İletişime Geçin",
-    "description": "Yeni fırsatları, ilginç projeleri ve yaratıcı zorlukları tartışmaya her zaman açığım. İlk uygulamanızı oluşturmak isteyen bir startup veya sistemlerinizi modernize etmek isteyen köklü bir şirket olun, yardım etmek için buradayım."
-  },
-  "contactInfo": {
-    "email": "E-posta",
-    "phone": "Telefon",
-    "location": "Konum",
-    "responseTime": "Yanıt Süresi", 
-    "responseTimeValue": "24 saat içinde"
-  },
-  "whyWorkWithMe": {
-    "title": "Neden Benimle Çalışmalısınız?",
-    "stats": {
-      "projectsDelivered": "Teslim Edilen Projeler",
-      "clientSatisfaction": "Müşteri Memnuniyeti",
-      "yearsExperience": "Yıllık Deneyim",
-      "technologies": "Teknolojiler"
-    }
-  },
-  "form": {
-    "placeholders": {
-      "name": "Adınız *",
-      "email": "E-postanız *", 
-      "company": "Şirket (İsteğe bağlı)",
-      "subject": "Konu *",
-      "message": "Projenizi anlatın... *"
-    },
-    "projectType": {
-      "label": "Proje Türü",
-      "options": {
-        "web": "Web Geliştirme",
-        "mobile": "Mobil Uygulama",
-        "fullstack": "Full Stack",
-        "consultation": "Danışmanlık", 
-        "other": "Diğer"
+  "skills": {
+    "title": "Becerilerim ve Uzmanlığım",
+    "categories": {
+      "frontend": {
+        "title": "Frontend",
+        "description": "Duyarlı ve etkileşimli kullanıcı arayüzleri oluşturma"
+      },
+      "backend": {
+        "title": "Backend",
+        "description": "Sağlam sunucu tarafı uygulamaları geliştirme"
+      },
+      "database": {
+        "title": "Veritabanı",
+        "description": "Veri depolama yönetimi ve optimizasyonu"
+      },
+      "tools": {
+        "title": "Araçlar ve Yöntemler",
+        "description": "Modern araçlar ve metodolojiler kullanma"
+      },
+      "other": {
+        "title": "Diğer",
+        "description": "Ek beceriler ve yetkinlikler"
       }
     },
-    "buttons": {
-      "send": "Mesaj Gönder",
-      "sending": "Gönderiliyor..."
+    "skillNames": {
+      "react": "React",
+      "typescript": "TypeScript",
+      "nextjs": "Next.js",
+      "tailwind": "Tailwind CSS",
+      "javascript": "JavaScript",
+      "htmlcss": "HTML/CSS",
+      "nodejs": "Node.js",
+      "express": "Express",
+      "python": "Python",
+      "django": "Django",
+      "laravel": "Laravel",
+      "nestjs": "Nest.js",
+      "mongodb": "MongoDB",
+      "postgresql": "PostgreSQL",
+      "mysql": "MySQL",
+      "nosql": "NoSQL",
+      "firebase": "Firebase",
+      "git": "Git",
+      "jira": "Jira",
+      "figma": "Figma",
+      "notion": "Notion",
+      "testing": "Test",
+      "restfulapis": "RESTful APIs",
+      "problemsolving": "Problem Çözme",
+      "communication": "İletişim",
+      "teamleadership": "Takım Liderliği",
+      "projectmanagement": "Proje Yönetimi",
+      "uiuxdesign": "UI/UX Tasarım",
+      "performanceoptimization": "Performans Optimizasyonu",
+      "github": "GitHub"
+    }
+  },
+  "contact": {
+    "title": "Birlikte Çalışalım",
+    "description": "Aklınızda bir proje mi var? Bunu duymak isterim. Bana bir mesaj gönderin ve birlikte harika bir şey inşa etmeye başlayalım.",
+    "getInTouch": {
+      "title": "İletişime Geçin",
+      "description": "Yeni fırsatları, ilginç projeleri ve yaratıcı zorlukları tartışmaya her zaman açığım. İlk uygulamanızı oluşturmak isteyen bir startup veya sistemlerinizi modernize etmek isteyen köklü bir şirket olun, yardım etmek için buradayım."
     },
-    "successMessage": "Mesajınız için teşekkürler! Yakında size geri döneceğim."
+    "contactInfo": {
+      "email": "E-posta",
+      "phone": "Telefon",
+      "location": "Konum",
+      "responseTime": "Yanıt Süresi",
+      "responseTimeValue": "24 saat içinde"
+    },
+    "whyWorkWithMe": {
+      "title": "Neden Benimle Çalışmalısınız?",
+      "stats": {
+        "projectsDelivered": "Teslim Edilen Projeler",
+        "clientSatisfaction": "Müşteri Memnuniyeti",
+        "yearsExperience": "Yıllık Deneyim",
+        "technologies": "Teknolojiler"
+      }
+    },
+    "form": {
+      "placeholders": {
+        "name": "Adınız *",
+        "email": "E-postanız *",
+        "company": "Şirket (İsteğe bağlı)",
+        "subject": "Konu *",
+        "message": "Projenizi anlatın... *"
+      },
+      "projectType": {
+        "label": "Proje Türü",
+        "options": {
+          "web": "Web Geliştirme",
+          "mobile": "Mobil Uygulama",
+          "fullstack": "Full Stack",
+          "consultation": "Danışmanlık",
+          "other": "Diğer"
+        }
+      },
+      "buttons": {
+        "send": "Mesaj Gönder",
+        "sending": "Gönderiliyor..."
+      },
+      "successMessage": "Mesajınız için teşekkürler! Yakında size geri döneceğim."
     }
   },
   "experience": {
     "sectionTitle": "İş Deneyimi",
     "sectionDescription": "Üretim sistemleri oluşturma konusundaki profesyonel yolculuğum ve kurumsal iş deneyimim.",
     "roles": {
+      "onpoint": {
+        "role": "Frontend / Full Stack Mühendisi",
+        "company": "OnPoint (Kuveyt)",
+        "type": "Uzaktan (Remote)",
+        "duration": "",
+        "bullets": [
+          "React 19, Next.js, TypeScript ve TailwindCSS kullanarak 5+ kurumsal web platformu, çok portallı yönetim paneli ve gerçek zamanlı pazar yeri mimarisi geliştirmek.",
+          "TanStack React Query, React Hook Form ve Recharts ile Muhasebe, CRM, İK, Envanter, E-Ticaret, Rezervasyon ve Web Sitesi Oluşturucu dahil 17 modüllü ERP sistemi inşa etmek.",
+          "14 modüllü yönetim panelleri, dijital cüzdanlar, abonelik planları ve 5 kullanıcı rolü ile entegre SignalR tabanlı canlı açık artırma ve bildirim sistemleri geliştirmek.",
+          "OpenAPI tabanlı TypeScript tipleri, Zod şema doğrulaması ve i18next ile Arapça/İngilizce (RTL) destekli 6 portallı Rafeej platformunu oluşturmak."
+        ]
+      },
       "zimam": {
         "role": "Full Stack Mühendisi",
         "company": "Zimam Company (Suudi Arabistan)",
         "type": "Uzaktan (Remote)",
-        "duration": "Ocak 2026 - Günümüz",
+        "duration": "Ocak 2026 - Ağustos 2026",
         "bullets": [
           "Suudi Arabistan Hac ve Umre Bakanlığı (وزارة الحج والعمرة) için Vue.js (ön uç) ve Laravel (arka uç) kullanarak büyük ölçekli kurumsal Hac Yönetim ve Lojistik Portalı mimarisini tasarlamak ve geliştirmek.",
           "Yüksek eşzamanlı istekleri ve arka plan işlemlerini (asenkron görevler) yüksek yük altında verimli yönetmek amacıyla Laravel Redis kuyruk sistemleri ve optimize edilmiş güvenli RESTful API'ler oluşturmak.",
