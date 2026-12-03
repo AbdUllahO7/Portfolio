@@ -3,13 +3,14 @@
 import { FeaturesSectionDemo } from "@/components/FeaturesSectionDemo";
 import { BackgroundLines } from "@/components/ui/background-lines";
 import { HoverEffect } from "@/components/ui/card-hover-effect";
-import { HeroParallax } from "@/components/ui/hero-parallax";
+import Hero3D from "@/components/sections/Hero3D";
+import { HeroScrollInto } from "@/components/ui/hero-scroll-into";
+import { Scroll3DSection, Scroll3DProgressAndOrbs } from "@/components/ui/scroll-3d-section";
 import { InfiniteMovingCards } from "@/components/ui/infinite-moving-cards";
 import { TimelineSection } from "@/components/ui/timeline";
 import { FloatingDock } from "@/components/ui/floating-dock";
 import SkillsSection from "@/components/skills-section";
 
-import { product } from "@/constants/heroParallaxData";
 import { getItems } from "@/constants/hoverEffectData";
 import { getTestimonials } from "@/constants/testimonialsData";
 
@@ -32,88 +33,92 @@ export default function Home() {
   return (
     <main className="w-full min-h-screen bg-white dark:bg-black transition-colors duration-300">
       <Header />
+      <Scroll3DProgressAndOrbs />
 
       <div className="bg-white dark:bg-slate-900 transition-colors duration-300 relative">
-        {/* Background animation for the Hero section */}
-        <div className="absolute inset-x-0 top-0 h-screen pointer-events-none z-0">
-          <BackgroundLines className="bg-transparent h-full w-full">
-            <></>
-          </BackgroundLines>
-        </div>
-
-        {/* Hero Section */}
+        {/* Hero Section — pinned "scroll into" intro. The animated lines are
+            passed as the background slot so they stay inside the pinned stage
+            and get the slower background parallax + fade. */}
         <section className="relative z-10" id="home">
-          <HeroParallax products={product} />
+          <HeroScrollInto
+            background={
+              <BackgroundLines className="bg-transparent h-full w-full md:h-full">
+                <></>
+              </BackgroundLines>
+            }
+          >
+            <Hero3D />
+          </HeroScrollInto>
         </section>
 
         <div className="container mx-auto relative z-10">
           {/* About Section */}
-          <section id="about" className="relative">
+          <Scroll3DSection id="about" className="relative" tiltAngle={6}>
             <HoverEffect 
               items={items}
               className="w-full"
             />
-          </section>
+          </Scroll3DSection>
 
           {/* Services Section (Original) */}
-          <section className="mt-[80px] relative" id="services">
+          <Scroll3DSection className="mt-[80px] relative" id="services" tiltAngle={7}>
             <FeaturesSectionDemo key={i18n.language} />
-          </section>
+          </Scroll3DSection>
 
           {/* Additional Services Section */}
-          <section id="services-detailed" className="relative">
+          <Scroll3DSection id="services-detailed" className="relative" tiltAngle={8}>
             <ServicesSection key={i18n.language}/>
-          </section>
+          </Scroll3DSection>
 
           {/* Technology Stack Section */}
-          <section id="tech-stack" className="relative">
+          <Scroll3DSection id="tech-stack" className="relative" tiltAngle={8}>
             <TechStackSection key={i18n.language}/>
-          </section>
+          </Scroll3DSection>
 
           {/* Work Experience Section */}
-          <section id="experience" className="relative">
+          <Scroll3DSection id="experience" className="relative" tiltAngle={5}>
             <ExperienceSection key={i18n.language}/>
-          </section>
+          </Scroll3DSection>
 
           {/* Case Studies Section */}
-          <section id="case-studies" className="relative">
+          <Scroll3DSection id="case-studies" className="relative" tiltAngle={6}>
             <CaseStudiesSection key={i18n.language}/>
-          </section>
+          </Scroll3DSection>
 
           {/* Timeline Section */}
-          <section id="timeline">
-            <TimelineSection  key={i18n.language}/>
-          </section>
+          <Scroll3DSection id="timeline" tiltAngle={5}>
+            <TimelineSection key={i18n.language}/>
+          </Scroll3DSection>
 
           {/* Work Process Section */}
-          <section id="process" className="relative">
+          <Scroll3DSection id="process" className="relative" tiltAngle={8}>
             <ProcessSection key={i18n.language}/>
-          </section>
+          </Scroll3DSection>
 
           {/* Statistics Section */}
-          <section id="statistics" className="relative">
+          <Scroll3DSection id="statistics" className="relative" tiltAngle={8}>
             <StatisticsSection />
-          </section>
+          </Scroll3DSection>
 
           {/* Testimonials Section */}
-          <section id="testimonials" className="rounded-md flex flex-col antialiased items-center justify-center relative overflow-hidden">
+          <Scroll3DSection id="testimonials" className="rounded-md flex flex-col antialiased items-center justify-center relative overflow-hidden" tiltAngle={6}>
             <InfiniteMovingCards
               items={testimonials}
               direction="left"
               speed="fast"
               key={i18n.language}
             />
-          </section>
+          </Scroll3DSection>
 
           {/* Skills Section */}
-          <section id="skills" className="relative flex flex-col overflow-hidden">
+          <Scroll3DSection id="skills" className="relative flex flex-col overflow-hidden" tiltAngle={6}>
             <SkillsSection/>
-          </section>
+          </Scroll3DSection>
 
           {/* Contact Form Section */}
-          <section id="contact" className="relative">
+          <Scroll3DSection id="contact" className="relative" tiltAngle={7}>
             <ContactFormSection/>
-          </section>
+          </Scroll3DSection>
 
           {/* Social Links */}
           <section id="links" className="relative flex items-center justify-center h-[15rem] w-full">
